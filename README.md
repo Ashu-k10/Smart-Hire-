@@ -1,6 +1,8 @@
 # SmartHire Streamlit UI
 
-Copy `app.py` and `requirements.txt` into the same folder as your existing:
+File Structure : 
+- '`requirements.txt`
+- '`app.py`
 - `questions.py`
 - `interview_agent.py`
 - `report_generator.py`
