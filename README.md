@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 🤖 SmartHire -- AI-Powered Mock Interview Agent
 
 ### Practice technical interviews. Get AI-powered feedback. Improve with every answer.
@@ -271,7 +271,7 @@ Working on SmartHire provides practical experience with:
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 **SmartHire -- Prepare smarter. Practice better. Interview with
 confidence.**
-:::
+
