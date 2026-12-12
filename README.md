@@ -13,7 +13,7 @@ reports.
 [![Ollama](https://img.shields.io/badge/Ollama-Local%20LLM-black)](https://ollama.com/)
 [![Llama
 3](https://img.shields.io/badge/Model-Llama%203-7C3AED)](https://www.llama.com/)
-:::
+
 
 ------------------------------------------------------------------------
 
